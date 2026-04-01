@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wenting Chua — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <span class="nav-name">WenTing Chua</span>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="https://www.linkedin.com/in/wentingchua16/" target="_blank" rel="noopener" class="nav-linkedin">LinkedIn ↗</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="about" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">WenTing Chua</h1>
+      <p class="hero-tagline">
+        Building things that (hopefully) work — from Telegram bots to smart glasses.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View my projects</a>
+        <a href="https://www.linkedin.com/in/wentingchua16/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">Scroll down ↓</div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <h2>Projects</h2>
+      <p class="section-sub">A collection of things I've built and learnt from</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project 1: Hack & Roll -->
+      <article class="project-card featured">
+        <div class="project-meta">
+          <span class="project-tag hackathon">hackathon</span>
+          <span class="project-date">Jan 17–18, 2026</span>
+        </div>
+        <h3 class="project-title">Research Assistant Chrome Extension</h3>
+        <p class="project-event">Hack &amp; Roll 2026</p>
+        <p class="project-desc">
+          A Chrome extension that helps users collect, annotate, and organise research sources while browsing.
+          Supports metadata extraction from web pages and PDFs, highlights quotes with comments, and organises
+          sources into folders — all stored locally without a backend server.
+        </p>
+        <div class="project-stack">
+          <span>Chrome Extension (MV3)</span>
+          <span>Vanilla JS</span>
+          <span>HTML/CSS</span>
+          <span>Bootstrap 5</span>
+          <span>pdfjs-dist</span>
+          <span>chrome.storage.local</span>
+        </div>
+        <details class="project-learnings">
+          <summary>What I Learnt</summary>
+          <ul>
+            <li>Worked with unstructured and inconsistent data from web pages and PDFs.</li>
+            <li>Learnt browser APIs and document parsing under time constraints.</li>
+            <li>Designed heuristics to handle missing or incomplete metadata.</li>
+            <li>Developed a robust local-only architecture while balancing usability and feasibility.</li>
+            <li>Strengthened my ability to rapidly learn new platforms and adapt under real-world constraints.</li>
+          </ul>
+        </details>
+        <div class="project-links">
+          <!-- Add your links here when ready -->
+          <a href="#" class="link-btn disabled" aria-disabled="true">GitHub</a>
+          <a href="#" class="link-btn disabled" aria-disabled="true">Demo</a>
+        </div>
+      </article>
+
+      <!-- Project 2: GalaxZ -->
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-tag personal">personal project</span>
+          <span class="project-date">May – Aug 2024</span>
+        </div>
+        <h3 class="project-title">GalaxZ — Sleep Tracker</h3>
+        <p class="project-event">Mobile Application</p>
+        <p class="project-desc">
+          A mobile app designed to promote healthier sleep habits by allowing users to log sleep sessions
+          and visualise trends over time. Focused on simplicity and usability to encourage consistent tracking.
+        </p>
+        <div class="project-stack">
+          <span>Flutter</span>
+          <span>Dart</span>
+          <span>Firebase Firestore</span>
+        </div>
+        <details class="project-learnings">
+          <summary>What I Learnt</summary>
+          <ul>
+            <li>My first exposure to coding — learnt programming fundamentals, mobile development, and debugging from scratch.</li>
+            <li>Learnt how front-end interfaces interact with backend data storage.</li>
+            <li>Gained confidence in breaking down large problems into manageable components.</li>
+            <li>Developed an appreciation for iterative development and testing.</li>
+          </ul>
+        </details>
+        <div class="project-links">
+          <!-- Add your links here when ready -->
+          <a href="#" class="link-btn disabled" aria-disabled="true">GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 3: Split Shark -->
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-tag personal">personal project</span>
+          <span class="project-date">Jan 2025</span>
+        </div>
+        <h3 class="project-title">Split Shark</h3>
+        <p class="project-event">Telegram Expense Tracker Bot</p>
+        <p class="project-desc">
+          A Telegram bot that automates group expense tracking and balance settlement. Lets users log
+          expenses, split costs among group members, and view outstanding balances in real time.
+        </p>
+        <div class="project-stack">
+          <span>Python</span>
+          <span>Telegram Bot API</span>
+          <span>SQLite</span>
+          <span>FreeCurrencyAPI</span>
+          <span>PythonAnywhere</span>
+        </div>
+        <details class="project-learnings">
+          <summary>What I Learnt</summary>
+          <ul>
+            <li>Applied Python scripting to design event-driven workflows that respond to real-time user inputs.</li>
+            <li>Integrated third-party APIs and handled structured JSON data for live currency conversion.</li>
+            <li>Designed data schemas and aggregation logic to ensure accurate balance calculation.</li>
+            <li>Built a complete, deployable system independently — from logic design to hosting.</li>
+          </ul>
+        </details>
+        <div class="project-links">
+          <!-- Add your links here when ready -->
+          <a href="#" class="link-btn disabled" aria-disabled="true">GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 4: Smart Glasses -->
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-tag bootcamp">bootcamp</span>
+          <span class="project-date">Jan 6–11, 2025</span>
+        </div>
+        <h3 class="project-title">Threat Recognition System</h3>
+        <p class="project-event">Smart Glasses Bootcamp — XREAL</p>
+        <p class="project-desc">
+          A prototype system for XREAL smart glasses that performs real-time threat recognition for travel
+          safety. The system captures images, analyses potential threats, and recommends follow-up actions.
+        </p>
+        <div class="project-stack">
+          <span>Unity</span>
+          <span>C#</span>
+          <span>Gemini API</span>
+          <span>TOM Server</span>
+          <span>XREAL SDK</span>
+        </div>
+        <details class="project-learnings">
+          <summary>What I Learnt</summary>
+          <ul>
+            <li>Designed AI-assisted systems for constrained hardware environments.</li>
+            <li>Integrated vision-based inputs into real-time analysis pipelines.</li>
+            <li>Learnt to design UI/UX for unconventional display platforms.</li>
+            <li>Balanced technical feasibility with user safety and clarity.</li>
+          </ul>
+        </details>
+        <div class="project-links">
+          <!-- Add your links here when ready -->
+          <a href="#" class="link-btn disabled" aria-disabled="true">GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 5: Dell Innovate -->
+      <article class="project-card ongoing">
+        <div class="project-meta">
+          <span class="project-tag competition">competition</span>
+          <span class="project-date ongoing-badge">ongoing</span>
+        </div>
+        <h3 class="project-title">Technology-Enabled Communication Practice</h3>
+        <p class="project-event">Dell Innovate Challenge</p>
+        <p class="project-desc">
+          Exploring how technology can enable individuals with communication difficulties to practise
+          real-world communication safely and meaningfully. Designing interactive solutions that simulate
+          everyday communication scenarios while respecting accessibility and safety constraints.
+          <br /><br />
+          <em>Selected as one of five accepted proposals. MVP presentation ongoing.</em>
+        </p>
+        <div class="project-stack">
+          <span>Research-driven</span>
+          <span>Prototyping</span>
+          <span>Under development</span>
+        </div>
+        <details class="project-learnings">
+          <summary>What I Learnt</summary>
+          <ul>
+            <li>Stepped outside familiar CS problem spaces to deeply research assistive technologies and AAC users.</li>
+            <li>Learnt the importance of domain understanding before solution design.</li>
+            <li>Balanced realism, accessibility, safety, and cognitive load when evaluating ideas.</li>
+            <li>Strengthened my ability to approach open-ended, human-centred problems with empathy and structured reasoning.</li>
+          </ul>
+        </details>
+        <div class="project-links">
+          <!-- Add your links here when ready -->
+          <a href="#" class="link-btn disabled" aria-disabled="true">Details coming soon</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Built with HTML &amp; CSS · Hosted on GitHub Pages</p>
+    <p>
+      <a href="https://www.linkedin.com/in/wentingchua16/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </p>
+  </footer>
+
+</body>
+</html>
